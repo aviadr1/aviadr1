@@ -18,7 +18,7 @@ I build practical AI systems, tools, and developer workflows.
 - Following: 10
 - Total stars across owned repos: 81
 - Total forks across owned repos: 34
-- Last updated: 2026-12-01
+- Last updated: 2026-12-03
 <!-- GITHUB-STATS:END -->
 
 ## Latest Writing
