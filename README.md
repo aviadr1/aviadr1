@@ -13,12 +13,12 @@ I build practical AI systems, tools, and developer workflows.
 ## GitHub Snapshot
 
 <!-- GITHUB-STATS:START -->
-- Public repositories: 71
+- Public repositories: 73
 - Followers: 30
 - Following: 10
 - Total stars across owned repos: 81
 - Total forks across owned repos: 34
-- Last updated: 2026-12-04
+- Last updated: 2026-12-05
 <!-- GITHUB-STATS:END -->
 
 ## Latest Writing
